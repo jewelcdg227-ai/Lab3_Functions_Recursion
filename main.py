@@ -1,5 +1,5 @@
 import grades
-LAST_NAME = "de Guzman"
+LAST_NAME = "deGuzman"
 STUDENT_ID = "TUPM-25-0805"
 ID_SUM = sum(int(d) for d in STUDENT_ID if d.isdigit())
 scores = [
